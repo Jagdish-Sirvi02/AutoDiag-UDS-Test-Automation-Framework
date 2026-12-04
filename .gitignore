@@ -1,0 +1,7 @@
+# From GitHub template (keep whatever is there)
+__pycache__/
+*.pyc
+
+# Runtime logs
+logs/
+*.log
